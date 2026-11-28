@@ -185,6 +185,63 @@ svg.doodle * { vector-effect: non-scaling-stroke; }
 .mode-switch svg { width: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .footer-box { padding-bottom: 4.5rem; }
 
+.mode-switch {
+    position: fixed;
+    left: 50%;
+    bottom: 1rem;
+    translate: -50% 0;
+    z-index: 200;
+    display: flex;
+    gap: 0.3rem;
+    padding: 0.3rem;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 999px;
+    box-shadow: 4px 4px #249e9a;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mode-switch button {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 0.9rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #0f172a;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.mode-switch svg {
+    width: 1.1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mode-switch button[aria-pressed="true"] { background: #facc15; color: #422006; }
+
+@media (hover: hover) {
+    .mode-switch:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px #249e9a; }
+    .mode-switch button:hover { background: rgba(250, 204, 21, 0.35); }
+    .mode-switch button[aria-pressed="true"]:hover { background: #facc15; }
+    .mode-switch button:hover svg { transform: rotate(20deg) scale(1.2); }
+    .mode-switch button[data-mode-btn="interactive"]:hover svg { transform: rotate(90deg) scale(1.2); }
+}
+
+.mode-switch button:active { transform: scale(0.94); }
+.mode-switch button:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px; }
+
+@media (max-width: 480px) { .mode-switch span { display: none; } }
+
 @media (hover: hover) {
     .doodle:hover { --h: 1.3; color: var(--c); }
     svg.doodle:hover { fill: var(--f); }
