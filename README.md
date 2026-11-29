@@ -61,15 +61,9 @@ Live demo: https://lomba-website-ai.vercel.app
 5 directories, 31 files
 ```
 
-## Pengecek syarat
-
-```
-python tools/check.py --live --out
-```
-
 ## Teknologi
 
-HTML, CSS, JavaScript, Python, Vercel
+HTML, CSS, JavaScript, Vercel
 
 ## Pembuat
 

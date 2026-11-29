@@ -9,4 +9,4 @@ document.querySelectorAll("[data-words]").forEach((el) => {
         span.textContent = text;
         return i ? [" ", span] : [span];
     }));
-});
+});   

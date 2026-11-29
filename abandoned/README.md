@@ -1,1 +1,0 @@
-Website untuk Lomba Website Design AI   
