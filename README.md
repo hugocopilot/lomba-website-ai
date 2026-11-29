@@ -26,7 +26,6 @@ Live demo: https://lomba-website-ai.vercel.app
 │   ├── al-irsyad-applogo.png
 │   ├── al-irsyad-logo.png
 │   ├── al-irysad-logolpp.png
-│   ├── itoshi_sae.jpeg
 │   ├── o1.png
 │   ├── o2.png
 │   ├── o3.png
@@ -44,21 +43,18 @@ Live demo: https://lomba-website-ai.vercel.app
 │   ├── concepts.js
 │   ├── doodles.js
 │   ├── mode.js
-│   ├── transitions.js
+│   ├── switch.js
+│   ├── transition.js
 │   └── words.js
-├── tools
-│   ├── checker.py
-│   └── cp437
 ├── about.html
 ├── contact.html
 ├── home.html
 ├── index.html
 ├── LICENSE
 ├── README.md
-├── report.txt
 └── vercel.json
 
-5 directories, 31 files
+4 directories, 28 files
 ```
 
 ## Teknologi
