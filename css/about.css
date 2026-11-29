@@ -1,5 +1,4 @@
 .hero-bg { grid-template-columns: minmax(0, 1fr); }
-.content { box-sizing: border-box; }
 .content h1 { font-size: clamp(1.4rem, 6.2vw, 3.2rem); overflow-wrap: anywhere; }
 
 .about-section {
