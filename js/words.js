@@ -1,9 +1,12 @@
-function splitWords(el) {
-  const text = el.textContent.trim();
-  el.setAttribute("aria-label", text);
-  el.innerHTML = text.split(/\s+/).map((w, i) =>
-    `<span class="word" aria-hidden="true" style="--i:${i}">${w}</span>`
-  ).join(" ");
-}
-
-document.querySelectorAll("[data-words]").forEach(splitWords);
+document.querySelectorAll("[data-words]").forEach((el) => {
+    const words = el.textContent.trim().split(/\s+/);
+    el.setAttribute("aria-label", words.join(" "));
+    el.replaceChildren(...words.flatMap((text, i) => {
+        const span = document.createElement("span");
+        span.className = "word";
+        span.setAttribute("aria-hidden", "true");
+        span.style.setProperty("--i", i);
+        span.textContent = text;
+        return i ? [" ", span] : [span];
+    }));
+});
