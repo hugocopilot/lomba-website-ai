@@ -13,6 +13,7 @@
             var saved = localStorage.getItem("mode");
             var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
             document.documentElement.dataset.mode = saved || (calm ? "formal" : "interactive");
+            if (saved) document.documentElement.dataset.returning = "1";
         } catch (e) {}
         </script>
         <link rel="stylesheet" href="css/splash.css" />
